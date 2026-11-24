@@ -1019,10 +1019,26 @@ document.getElementById('edit-item-input').addEventListener('keydown', function(
   ctx.beginPath();
   ctx.roundRect(0, 0, 512, 512, 115);
   ctx.fill();
-  ctx.font = '300px serif';
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-  ctx.fillText('🛒', 256, 270);
+  ctx.strokeStyle = 'white';
+  ctx.fillStyle = 'white';
+  ctx.lineWidth = 40;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  ctx.beginPath();
+  ctx.moveTo(160, 118);
+  ctx.lineTo(78, 118);
+  ctx.lineTo(78, 304);
+  ctx.lineTo(132, 340);
+  ctx.lineTo(406, 340);
+  ctx.lineTo(430, 188);
+  ctx.lineTo(152, 118);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.arc(172, 416, 48, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.beginPath();
+  ctx.arc(362, 416, 48, 0, Math.PI * 2);
+  ctx.fill();
   document.getElementById('apple-icon').href = c.toDataURL('image/png');
 })();
 
@@ -1034,7 +1050,7 @@ document.getElementById('edit-item-input').addEventListener('keydown', function(
     start_url: './', display: 'standalone',
     background_color: '#F7F5F0', theme_color: '#2D6A4F',
     icons: [{
-      src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='115' fill='%232D6A4F'/%3E%3Ctext x='256' y='345' font-size='290' text-anchor='middle'%3E%F0%9F%9B%92%3C/text%3E%3C/svg%3E",
+      src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='115' fill='%232D6A4F'/%3E%3Cpolyline points='160,118 78,118 78,304 132,340 406,340 430,188 152,118' fill='none' stroke='white' stroke-width='40' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='172' cy='416' r='48' fill='white'/%3E%3Ccircle cx='362' cy='416' r='48' fill='white'/%3E%3C/svg%3E",
       sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable'
     }]
   };
